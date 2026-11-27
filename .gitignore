@@ -1,0 +1,33 @@
+# Local
+.DS_Store
+*.local
+*.log*
+
+# Dependencies & build
+node_modules/
+doc_build/
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Local caches / temp
+.accelerate/
+.pnpm-store/
+.trash-*/
+.~*
+
+# Third-party / copyrighted course material (kept local, never pushed)
+数字集成电路静态时序分析基础.zip
+吾爱IC社区笔试面试问题汇总V1(8).pdf
+TSMC12nm A55 Training Slides.pdf
+STA圣经/
+STA圣经.zip
+Innovus workshop精简浓缩版.pdf
+Innovus_IEEE1801.tar.gz
+IC后端训练营Day*.docx
+IC后端基本概念和专业术语.docx
+吾爱IC训练营学习指南.docx
+\[吾爱IC社区\] - *.docx
+N28vs N12.xls

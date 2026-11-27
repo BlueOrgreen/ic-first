@@ -1,0 +1,363 @@
+[
+  "index",
+  "ic-digital-backend-learning-roadmap",
+  {
+    "type": "section-header",
+    "label": "基础篇"
+  },
+  {
+    "type": "custom-link",
+    "label": "数字逻辑与标准单元",
+    "collapsible": true,
+    "collapsed": false,
+    "items": [
+      {
+        "label": "45 - 基本逻辑单元入门",
+        "link": "/45-basic-logic-cells-入门"
+      },
+      {
+        "label": "57 - 标准单元的三种形式入门",
+        "link": "/57-standard-cell-three-forms-入门"
+      }
+    ]
+  },
+  {
+    "type": "custom-link",
+    "label": "MOS / CMOS 器件",
+    "collapsible": true,
+    "collapsed": true,
+    "items": [
+      {
+        "label": "43 - PMOS 与 CMOS 入门",
+        "link": "/43-pmos-cmos-入门"
+      },
+      {
+        "label": "44 - MOS 终端与 N-Well 入门",
+        "link": "/44-mos-gate-sd-nwell-入门"
+      },
+      {
+        "label": "55 - MOSFET 体效应入门",
+        "link": "/55-mos-body-effect-入门"
+      },
+      {
+        "label": "56 - MOSFET 沟道长度调制入门",
+        "link": "/56-mos-channel-length-modulation-入门"
+      }
+    ]
+  },
+  {
+    "type": "custom-link",
+    "label": "Verilog / 综合 / SDC",
+    "collapsible": true,
+    "collapsed": true,
+    "items": [
+      {
+        "label": "15 - SDC 入门（时序约束）",
+        "link": "/15-sdc-入门"
+      }
+    ]
+  },
+  {
+    "type": "custom-link",
+    "label": "STA 与时序路径",
+    "collapsible": true,
+    "collapsed": true,
+    "items": [
+      {
+        "label": "60 - STA 与时钟 CLK 小白读懂",
+        "link": "/60-sta-clk-入门"
+      },
+      {
+        "label": "61 - 特殊时序检查·多时钟入门",
+        "link": "/61-特殊时序检查-多时钟-入门"
+      },
+      {
+        "label": "63 - Time Borrowing 入门",
+        "link": "/63-time-borrowing-入门"
+      },
+      {
+        "label": "64 - Data To Data Check 入门",
+        "link": "/64-data-to-data-check-入门"
+      },
+      {
+        "label": "41 - STA Timing Paths 入门",
+        "link": "/41-sta-timing-paths-入门"
+      },
+      {
+        "label": "09 - 触发器 / Timing Check 与时序路径",
+        "link": "/09-flip-flop-timing-check-and-path"
+      },
+      {
+        "label": "13 - Data Path 入门",
+        "link": "/13-data-path-入门"
+      },
+      {
+        "label": "14 - Launch / Capture Path 入门",
+        "link": "/14-launch-capture-path-入门"
+      },
+      {
+        "label": "52 - Clock Skew 入门",
+        "link": "/52-clock-skew-入门"
+      }
+    ]
+  },
+  {
+    "type": "custom-link",
+    "label": "延迟 / Setup-Hold / PVT",
+    "collapsible": true,
+    "collapsed": true,
+    "items": [
+      {
+        "label": "11 - Cell Delay 与 Input Transition",
+        "link": "/11-cell-delay-and-input-transition"
+      },
+      {
+        "label": "18 - Cell Delay / Slew / Load 入门",
+        "link": "/18-cell-delay-slew-load-入门"
+      },
+      {
+        "label": "39 - Setup 与 Hold 入门",
+        "link": "/39-setup-hold-入门"
+      },
+      {
+        "label": "40 - 延迟计算模型入门",
+        "link": "/40-delay-calculation-models-入门"
+      },
+      {
+        "label": "47 - RC 模型入门",
+        "link": "/47-rc-model-入门"
+      },
+      {
+        "label": "48 - PVT 入门",
+        "link": "/48-pvt-入门"
+      },
+      {
+        "label": "49 - OCV 入门",
+        "link": "/49-ocv-入门"
+      },
+      {
+        "label": "50 - CRPR 入门",
+        "link": "/50-crpr-入门"
+      }
+    ]
+  },
+  {
+    "type": "section-header",
+    "label": "专题笔记"
+  },
+  {
+    "type": "dir",
+    "name": "notes",
+    "label": "专题笔记",
+    "collapsible": true,
+    "collapsed": true
+  },
+  {
+    "type": "section-header",
+    "label": "吾爱 IC 知识笔记"
+  },
+  {
+    "type": "dir",
+    "name": "吾爱ic知识笔记",
+    "label": "吾爱ic知识笔记",
+    "collapsible": true,
+    "collapsed": true
+  },
+  {
+    "type": "section-header",
+    "label": "后端篇"
+  },
+  {
+    "type": "custom-link",
+    "label": "流程与术语",
+    "collapsible": true,
+    "collapsed": false,
+    "items": [
+      {
+        "label": "35 - 数字 IC 设计全流程入门",
+        "link": "/35-digital-ic-design-flow-入门"
+      },
+      {
+        "label": "12 - P&R 入门",
+        "link": "/12-pnr-入门"
+      },
+      {
+        "label": "30 - RTL2GDS 流程与工具链",
+        "link": "/30-rtl2gds-flow-and-tools-入门"
+      },
+      {
+        "label": "51 - 后端术语速查",
+        "link": "/51-backend-glossary-入门"
+      }
+    ]
+  },
+  {
+    "type": "custom-link",
+    "label": "标准单元与物理网格",
+    "collapsible": true,
+    "collapsed": true,
+    "items": [
+      {
+        "label": "36 - 标准单元库入门",
+        "link": "/36-standard-cell-library-入门"
+      },
+      {
+        "label": "54 - 标准单元命名规则",
+        "link": "/54-standard-cell-naming-入门"
+      },
+      {
+        "label": "37 - Row 与 Site 入门",
+        "link": "/37-row-site-入门"
+      },
+      {
+        "label": "38 - Port / Terminal / Pin 入门",
+        "link": "/38-port-terminal-pin-入门"
+      }
+    ]
+  },
+  {
+    "type": "custom-link",
+    "label": "Floorplan / Power / Metal",
+    "collapsible": true,
+    "collapsed": true,
+    "items": [
+      {
+        "label": "16 - Floorplan 入门",
+        "link": "/16-floorplan-入门"
+      },
+      {
+        "label": "17 - IO Position 入门",
+        "link": "/17-io-position-入门"
+      },
+      {
+        "label": "28 - VDD 与 VSS 入门",
+        "link": "/28-vdd-vss-入门"
+      },
+      {
+        "label": "53 - Metal Stack 入门",
+        "link": "/53-metal-stack-入门"
+      },
+      {
+        "label": "46 - IR Drop 入门",
+        "link": "/46-ir-drop-入门"
+      },
+      {
+        "label": "27 - Power Integrity 入门",
+        "link": "/27-power-integrity-入门"
+      }
+    ]
+  },
+  {
+    "type": "custom-link",
+    "label": "CTS / 时钟",
+    "collapsible": true,
+    "collapsed": true,
+    "items": [
+      {
+        "label": "24 - CTS 入门",
+        "link": "/24-cts-入门"
+      },
+      {
+        "label": "42 - PLL 入门",
+        "link": "/42-pll-入门"
+      },
+      {
+        "label": "58 - 时钟分频电路入门",
+        "link": "/58-clock-divider-circuit-入门"
+      }
+    ]
+  },
+  {
+    "type": "custom-link",
+    "label": "Signoff / 物理验证",
+    "collapsible": true,
+    "collapsed": true,
+    "items": [
+      {
+        "label": "19 - DFM 入门",
+        "link": "/19-dfm-入门"
+      },
+      {
+        "label": "25 - Physical Verification 入门",
+        "link": "/25-physical-verification-入门"
+      },
+      {
+        "label": "26 - GDS 入门",
+        "link": "/26-gds-入门"
+      },
+      {
+        "label": "29 - Logic Equivalence 入门",
+        "link": "/29-logic-equivalence-入门"
+      }
+    ]
+  },
+  {
+    "type": "custom-link",
+    "label": "数据 / 脚本 / 工具",
+    "collapsible": true,
+    "collapsed": true,
+    "items": [
+      {
+        "label": "31 - 后端关键文件入门",
+        "link": "/31-backend-file-formats-入门"
+      },
+      {
+        "label": "32 - Data Setup 入门",
+        "link": "/32-data-setup-入门"
+      },
+      {
+        "label": "33 - DRC Rule Deck 入门",
+        "link": "/33-drc-rule-deck-入门"
+      },
+      {
+        "label": "34 - Tcl 脚本入门",
+        "link": "/34-tcl-入门"
+      },
+      {
+        "label": "59 - Synopsys Tcl 入门",
+        "link": "/59-synopsys-tcl-入门"
+      },
+      {
+        "label": "21 - StarRC 入门",
+        "link": "/21-starrc-入门"
+      },
+      {
+        "label": "21 - STA 输入文件入门",
+        "link": "/21-sta-input-files-入门"
+      },
+      {
+        "label": "22 - STA 检查类型入门",
+        "link": "/22-sta-checks-入门"
+      },
+      {
+        "label": "23 - Cortex-A7 架构入门",
+        "link": "/23-cortex-a7-mpcore-架构入门"
+      },
+      {
+        "label": "10 - DFT 入门（选修）",
+        "link": "/10-dft-入门"
+      }
+    ]
+  },
+  {
+    "type": "section-header",
+    "label": "计划与求职"
+  },
+  "07-interview-questions",
+  {
+    "type": "dir",
+    "name": "面试汇总",
+    "label": "面试汇总",
+    "collapsible": true,
+    "collapsed": true
+  },
+  {
+    "type": "dir",
+    "name": "命令集合",
+    "label": "命令集合",
+    "collapsible": true,
+    "collapsed": true
+  },
+  "08-resources-and-career",
+  "README"
+]

@@ -1,0 +1,18 @@
+flowchart TB
+    subgraph 标准单元库 Standard Cell Library
+        LIB[".lib / .lib.gz<br/>时序·功耗·功能模型"]
+        LEF[".lef<br/>物理抽象：尺寸、pin 位置"]
+        GDS[".gds<br/>单元真实版图"]
+        VER[".v / .db<br/>功能网表（可选）"]
+        DOC["文档：使用规则、推荐走线等"]
+    end
+
+    SYN["综合 Synthesis<br/>Design Compiler / Genus"]
+    STA["静态时序 STA<br/>PrimeTime / Tempus"]
+    PR["布局布线 P&R<br/>Innovus / ICC2"]
+
+    LIB --> SYN
+    LIB --> STA
+    LEF --> PR
+    GDS --> PR
+    LEF --> STA
